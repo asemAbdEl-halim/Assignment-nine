@@ -1,0 +1,272 @@
+/* Global Styles */
+body {
+  background-color: #e7f2fb !important;
+  box-sizing: border-box;
+}
+:root {
+  --main-color: #752afc;
+  font-family: sans-serif;
+}
+
+/* Private sections Styles */
+/* Nav Start */
+nav {
+  box-shadow: 7px 7px 15px #00000040;
+}
+nav .nav-tittle span i {
+  background-color: var(--main-color);
+  padding: 0.8rem;
+  width: fit-content;
+  border-radius: 0.8rem;
+}
+nav .nav-tittle h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1rem;
+  margin-top: 0.5rem;
+}
+nav .nav-tittle h2 span {
+  color: var(--main-color);
+}
+nav .nav-tittle p {
+  font-size: 1rem;
+  font-weight: 700;
+}
+nav .nav-details button {
+  transition: all 0.3s ease;
+}
+nav .nav-details button:hover {
+  transform: translateY(-0.3rem);
+  box-shadow: 3px 3px 15px #8652e6;
+}
+nav .nav-details .btn-color,
+.modal-dialog button:nth-child(2),
+.modal-dialog button:last-child {
+  font-weight: 700;
+  font-size: 0.8rem;
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--main-color);
+  --bs-btn-border-color: var(--main-color);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--main-color);
+  --bs-btn-hover-border-color: var(--main-color);
+  --bs-btn-focus-shadow-rgb: 49, 132, 253;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--main-color);
+  --bs-btn-active-border-color: var(--main-color);
+  --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+  --bs-btn-disabled-color: #fff;
+  --bs-btn-disabled-bg: var(--main-color);
+  --bs-btn-disabled-border-color: var(--main-color);
+}
+nav img {
+  width: 50px;
+  height: 50px;
+}
+/* Nav End */
+/* Main Start */
+main {
+  padding-block: 7rem;
+}
+main .card {
+  width: 100%;
+  margin-right: 5px;
+  transition: all 0.3s ease;
+}
+main .card:hover {
+  box-shadow: 5px 5px 10px #0000007d;
+}
+main .card i {
+  background-color: rgb(245, 183, 67);
+  width: fit-content;
+  padding: 0.8rem;
+  border-radius: 0.6rem;
+  margin-top: 0.5rem;
+}
+main .card:first-child i {
+  background-color: rgb(80, 80, 238);
+}
+main .card:last-child i {
+  background-color: rgb(238, 66, 66);
+}
+/* Main End */
+/* Modal Start */
+.image i {
+  width: fit-content;
+}
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border: solid 2px #752afc !important;
+  box-shadow: none !important;
+}
+input[type="checkbox"].red {
+  accent-color: red !important;
+}
+.modal-footer button:last-child {
+  padding-block: 0.5rem;
+}
+/* .modal-footer button:first-child,
+.modal-footer button:nth-child(2),
+.modal-footer button:last-child {
+  width: 48% !important;
+} */
+.modal-body {
+  height: 550px;
+  overflow: scroll;
+}
+/* Modal End */
+/* Section Start */
+section input:focus {
+  outline: none;
+  border: solid 2px #752afc !important;
+}
+.add-cards {
+  padding-block: 4rem;
+}
+.contact-placeholder {
+  align-items: center;
+}
+.contact-placeholder i {
+  background-color: #ffffff98;
+  color: #00000034;
+  width: fit-content;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  font-size: 3rem;
+}
+section .card header i {
+  background-color: rgb(255, 173, 22);
+  color: #fff;
+  width: fit-content;
+  padding: 0.5rem;
+  border-radius: 0.6rem;
+  font-size: 0.8rem !important;
+}
+section .card:last-child header i {
+  background-color: rgb(238, 66, 66);
+  color: #fff;
+  width: fit-content;
+  padding: 0.5rem;
+  border-radius: 0.6rem;
+  font-size: 0.8rem !important;
+}
+section .contact-cards img {
+  width: 50px;
+  height: 50px;
+  border-radius: 0.5rem;
+}
+section .contact-card {
+  width: 100%;
+  margin-right: 1rem;
+  padding: 2rem 1rem;
+  border-radius: 1.5rem;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+section .contact-card:hover {
+  box-shadow: 7px 7px 10px #0000004e;
+}
+.side {
+  position: sticky;
+  top: 0px;
+  height: fit-content;
+}
+.add-cards .about-user i {
+  width: fit-content;
+  padding: 0.4rem;
+  border-radius: 0.4rem;
+  background-color: #b6dfff;
+  color: #269ffc;
+  margin-right: 0.5rem;
+}
+.add-cards .icon-email i {
+  width: fit-content;
+  padding: 0.4rem;
+  border-radius: 0.4rem;
+  background-color: #f0cef9;
+  color: var(--main-color);
+  margin-right: 0.5rem;
+}
+.add-cards .icon-address i {
+  width: fit-content;
+  padding: 0.4rem;
+  border-radius: 0.4rem;
+  background-color: #cef9cf;
+  color: #2eb030;
+  margin-right: 0.5rem;
+}
+.buttons button {
+  border: none;
+  background-color: transparent;
+}
+.buttons button i {
+  transition: all 0.5s ease;
+}
+.buttons button:nth-child(1):hover i {
+  width: fit-content;
+  padding: 0.4rem;
+  border-radius: 0.4rem;
+  background-color: #fdffd6;
+  color: #ffcd04;
+  margin-right: 0.5rem;
+}
+.buttons button:nth-child(2):hover i {
+  width: fit-content;
+  padding: 0.4rem;
+  border-radius: 0.4rem;
+  background-color: #ffd8d6;
+  color: rgb(238, 66, 66);
+  margin-right: 0.5rem;
+}
+.buttons button:nth-child(3):hover i {
+  width: fit-content;
+  padding: 0.4rem;
+  border-radius: 0.4rem;
+  background-color: #b6dfff;
+  color: #269ffc;
+  margin-right: 0.5rem;
+}
+.buttons button:nth-child(4):hover i {
+  width: fit-content;
+  padding: 0.4rem;
+  border-radius: 0.4rem;
+  background-color: #ffd8d6;
+  color: rgb(238, 66, 66);
+  margin-right: 0.5rem;
+}
+.coctact-fav .picture img,
+.coctact-emergency .picture img {
+  width: 40px;
+  height: 40px;
+  border-radius: 0.6rem;
+}
+.coctact-fav .icon-phone i {
+  width: fit-content;
+  padding: 0.4rem;
+  border-radius: 0.4rem;
+  background-color: #cef9cf;
+  color: #2eb030;
+  margin-right: 0.5rem;
+}
+.coctact-fav .item:hover {
+  background-color: #fdffd6;
+  border-radius: 1rem;
+}
+.coctact-emergency .icon-phone i {
+  width: fit-content;
+  padding: 0.4rem;
+  border-radius: 0.4rem;
+  background-color: #ffd8d6;
+  color: rgb(238, 66, 66);
+  margin-right: 0.5rem;
+}
+.coctact-emergency .item:hover {
+  background-color: #ffe0e4f4;
+  border-radius: 1rem;
+}
+/* Section End */
+.modal {
+    backdrop-filter: blur(5px);
+}
